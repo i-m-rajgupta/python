@@ -67,5 +67,5 @@ print(2*3+5/6)
 print(3/4+44-(2**3)+23)
 
 """ Jenkins version """
-print("Update v1")
+print("Update v2")
 
